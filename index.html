@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discover | AURYX</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+    <a class="wordmark" href="index.html">AURYX<span> / </span>STUDIO</a>
+
+    <nav aria-label="Main navigation">
+        <a href="index.html" aria-current="page">Discover</a>
+        <a href="collection.html">Shop</a>
+        <a href="reviews.html">Stories</a>
+    </nav>
+
+    <div class="account-links">
+        <a href="login.html">Sign in</a>
+        <a class="join-link" href="register.html">Create account ↗</a>
+        <button class="bag-link" id="bag-open">
+            Bag <span id="bag-count">0</span>
+        </button>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark mode">Dark</button>
+    </div>
+</header>
+
+<main>
+    <section class="intro-hero">
+        <div class="intro-copy">
+            <p class="kicker">A NEW POINT OF VIEW ON EVERYDAY DRESS</p>
+            <h1>Make room<br>for <i>yourself.</i></h1>
+
+            <p class="intro-text">
+                A thoughtful wardrobe of modern essentials,
+                expressive layers and pieces you'll reach for again.
+            </p>
+
+            <a class="outline-link" href="collection.html">
+                Explore the collection ↗
+            </a>
+
+            <div class="hero-index">01 — THE EVERYDAY EDIT</div>
+        </div>
+
+        <div class="intro-image">
+            <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1200&q=85"
+                 alt="Fashion editorial portrait">
+            <div class="image-caption">AURYX / FORM STUDY 01</div>
+        </div>
+    </section>
+
+    <section class="manifesto">
+        <span class="kicker">OUR APPROACH</span>
+        <p>Good style isn't about more. It's about choosing <i>well.</i></p>
+    </section>
+
+    <section class="section-wrap">
+        <div class="section-head">
+            <div>
+                <span class="kicker">SELECTED FOR THIS MOMENT</span>
+                <h2>Pieces in focus</h2>
+            </div>
+            <a href="collection.html" class="simple-link">See everything ↗</a>
+        </div>
+
+        <div id="featured-grid" class="product-grid"></div>
+    </section>
+
+    <section class="editorial-row">
+        <div class="editorial-photo"></div>
+
+        <div class="editorial-copy">
+            <span class="kicker">THE AURYX POINT OF VIEW</span>
+            <h2>Built for<br><i>real life.</i></h2>
+
+            <p>
+                Versatile shapes, considered details and easy
+                combinations. Find your own way to wear them.
+            </p>
+
+            <a href="collection.html" class="outline-link">
+                Find your next favourite ↗
+            </a>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <div>
+        <a class="wordmark" href="index.html">AURYX<span> / </span>STUDIO</a>
+        <p>Considered clothing. Uncomplicated confidence.</p>
+    </div>
+
+    <div class="footer-links">
+        <a href="collection.html">Shop</a>
+        <a href="reviews.html">Stories</a>
+        <a href="login.html">Account</a>
+    </div>
+
+    <small>© 2026 AURYX STUDIO</small>
+</footer>
+
+<div class="drawer-shade" id="drawer-shade"></div>
+
+<aside class="bag-drawer" id="bag-drawer">
+    <button id="bag-close" class="drawer-close">×</button>
+    <h2>Your bag</h2>
+    <div id="bag-items"></div>
+    <p id="bag-total" class="bag-total"></p>
+</aside>
+
+<script src="script.js"></script>
+</body>
+</html>

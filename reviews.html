@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stories | AURYX</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+    <a class="wordmark" href="index.html">AURYX<span> / </span>STUDIO</a>
+
+    <nav aria-label="Main navigation">
+        <a href="index.html">Discover</a>
+        <a href="collection.html">Shop</a>
+        <a href="reviews.html" aria-current="page">Stories</a>
+    </nav>
+
+    <div class="account-links">
+        <a href="login.html">Sign in</a>
+        <a class="join-link" href="register.html">Create account ↗</a>
+        <button class="bag-link" id="bag-open">
+            Bag <span id="bag-count">0</span>
+        </button>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark mode">Dark</button>
+    </div>
+</header>
+
+<main>
+
+    <section class="shop-intro story-intro">
+        <span class="kicker">NOTES FROM THE COMMUNITY</span>
+        <h1>Worn. Loved.<br><i>Shared.</i></h1>
+        <p>Thoughts and experiences from the AURYX community.</p>
+    </section>
+
+    <section class="section-wrap stories-layout">
+
+        <div>
+            <span class="kicker">COMMUNITY NOTES</span>
+            <h2>What people are saying</h2>
+            <div id="story-list"></div>
+        </div>
+
+        <div class="story-form">
+            <span class="kicker">ADD YOUR VOICE</span>
+            <h2>Leave a note</h2>
+
+            <form id="story-form">
+                <label>Name</label>
+                <input id="story-name" required placeholder="Your name">
+
+                <label>Your rating</label>
+                <select id="story-rating">
+                    <option value="5">5 — Loved it</option>
+                    <option value="4">4 — Really good</option>
+                    <option value="3">3 — Good</option>
+                    <option value="2">2 — Could be better</option>
+                    <option value="1">1 — Not for me</option>
+                </select>
+
+                <label>Your experience</label>
+                <textarea id="story-text" rows="5" required
+                          placeholder="Write a few words..."></textarea>
+
+                <button class="solid-button" type="submit">
+                    Share your note ↗
+                </button>
+            </form>
+
+            <small>Demo reviews are stored in this browser.</small>
+        </div>
+
+    </section>
+</main>
+
+<footer class="footer">
+    <div>
+        <a class="wordmark" href="index.html">AURYX<span> / </span>STUDIO</a>
+        <p>Considered clothing. Uncomplicated confidence.</p>
+    </div>
+
+    <div class="footer-links">
+        <a href="collection.html">Shop</a>
+        <a href="reviews.html">Stories</a>
+        <a href="login.html">Account</a>
+    </div>
+
+    <small>© 2026 AURYX STUDIO</small>
+</footer>
+
+<div class="drawer-shade" id="drawer-shade"></div>
+
+<aside class="bag-drawer" id="bag-drawer">
+    <button id="bag-close" class="drawer-close">×</button>
+    <h2>Your bag</h2>
+    <div id="bag-items"></div>
+    <p id="bag-total" class="bag-total"></p>
+</aside>
+
+<script src="script.js"></script>
+</body>
+</html>
